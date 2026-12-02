@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: music-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: UPSTASH_REDIS_REST_URL
+        sync: false
+      - key: UPSTASH_REDIS_REST_TOKEN
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: DAILY_HOUR
+        value: "9"
+      - key: TZ_NAME
+        value: Asia/Tashkent
