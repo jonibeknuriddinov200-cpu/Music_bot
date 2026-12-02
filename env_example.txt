@@ -1,0 +1,15 @@
+# Telegram BotFather token
+BOT_TOKEN=PASTE_YOUR_BOT_TOKEN
+
+# 1-256 belgili tasodifiy maxfiy kalit
+WEBHOOK_SECRET=PASTE_A_LONG_RANDOM_SECRET
+
+# Render Web Service URL, oxirida / bo'lmasin
+WEBHOOK_URL=https://YOUR-SERVICE.onrender.com
+
+# Upstash Console -> database -> REST API
+UPSTASH_REDIS_REST_URL=https://YOUR-DATABASE.upstash.io
+UPSTASH_REDIS_REST_TOKEN=PASTE_YOUR_UPSTASH_TOKEN
+
+# us = AQSH charti; uz mavjud bo'lsa uz qilib ko'rish mumkin
+APPLE_COUNTRY=us
